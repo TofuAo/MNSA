@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official website of Masjid MNSA - Prayer times, events, donations, and community services">
+    <title>Masjid MNSA - Home</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#1e7e34">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Masjid MNSA">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- App Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512x512.png">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pwa.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-mosque"></i>
+                    <span>Masjid MNSA</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="prayer-times.html">Prayer Times</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="donate.html" class="donate-btn">Donate</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to Masjid MNSA</h1>
+                <p class="hero-subtitle">A place of worship, community, and spiritual growth</p>
+                <div class="hero-actions">
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                    <a href="events.html" class="btn btn-secondary">View Events</a>
+                </div>
+            </div>
+            <!-- Quick Prayer Times in Hero -->
+            <div class="hero-prayer-times">
+                <h3>Today's Prayer Times</h3>
+                <div class="prayer-times-grid" id="heroPrayerTimes">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Slider -->
+    <section class="announcements-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-bullhorn"></i> Announcements</h2>
+            </div>
+            <div class="announcements-slider" id="announcementsSlider">
+                <div class="announcement-slide active">
+                    <div class="announcement-badge urgent">Urgent</div>
+                    <h3>Ramadan Prayer Schedule Update</h3>
+                    <p>Please note the updated prayer times during the holy month of Ramadan. Tarawih prayers will begin at 8:30 PM.</p>
+                    <span class="announcement-date"><i class="far fa-calendar"></i> March 15, 2024</span>
+                </div>
+                <div class="announcement-slide">
+                    <div class="announcement-badge">Event</div>
+                    <h3>Community Iftar This Weekend</h3>
+                    <p>Join us for a community iftar dinner this Saturday at 6:30 PM. All are welcome!</p>
+                    <span class="announcement-date"><i class="far fa-calendar"></i> March 18, 2024</span>
+                </div>
+                <div class="announcement-slide">
+                    <div class="announcement-badge">Notice</div>
+                    <h3>New Quran Classes Starting</h3>
+                    <p>Registration is now open for our new Quran memorization classes. Contact the office for details.</p>
+                    <span class="announcement-date"><i class="far fa-calendar"></i> March 20, 2024</span>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev" id="prevAnnouncement"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots" id="announcementDots"></div>
+                <button class="slider-btn next" id="nextAnnouncement"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="events-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-calendar-alt"></i> Upcoming Events</h2>
+                <a href="events.html" class="view-all">View All Events <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="events-grid" id="eventsGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quick Links</h2>
+            </div>
+            <div class="links-grid">
+                <a href="prayer-times.html" class="link-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Prayer Times</h3>
+                    <p>View daily and monthly prayer schedules</p>
+                </a>
+                <a href="donate.html" class="link-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Donate</h3>
+                    <p>Support our Masjid and community programs</p>
+                </a>
+                <a href="contact.html" class="link-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Contact Us</h3>
+                    <p>Get in touch with our team</p>
+                </a>
+                <a href="events.html" class="link-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Register for Events</h3>
+                    <p>Sign up for upcoming programs</p>
+                </a>
+                <a href="about.html" class="link-card">
+                    <i class="fas fa-info-circle"></i>
+                    <h3>About Us</h3>
+                    <p>Learn about our mission and history</p>
+                </a>
+                <a href="blog.html" class="link-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Articles & Blog</h3>
+                    <p>Read our latest articles and khutbah summaries</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-mosque"></i> Masjid MNSA</h3>
+                    <p>A place of worship, community, and spiritual growth. Serving our community with dedication and faith.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="prayer-times.html">Prayer Times</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="donate.html">Donations</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="events.html">Event Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Mosque Street, City, State 12345</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@masjidmnsa.org</li>
+                    </ul>
+                    <a href="https://wa.me/15551234567" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Masjid MNSA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Online Status Indicator -->
+    <div id="onlineStatus" class="online-status"></div>
+
+    <script src="js/prayer-times.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pwa.js"></script>
+</body>
+</html>

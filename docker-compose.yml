@@ -1,0 +1,24 @@
+services:
+  masjid-website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: masjid-mnsa-website
+    ports:
+      - "8888:80"
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Kuala_Lumpur
+    # volumes:
+      # Optional: Mount for live updates (development)
+      # Uncomment the lines below if you want to mount local files
+      # - ./:/usr/share/nginx/html:ro
+    networks:
+      - masjid-network
+    labels:
+      - "com.masjid.description=Masjid MNSA Official Website"
+      - "com.masjid.version=1.0"
+
+networks:
+  masjid-network:
+    driver: bridge

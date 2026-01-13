@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Support Masjid MNSA through donations and contributions">
+    <title>Donate - Masjid MNSA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-mosque"></i>
+                    <span>Masjid MNSA</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="prayer-times.html">Prayer Times</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="donate.html" class="donate-btn active">Donate</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Support Our Masjid</h1>
+            <p>Your contributions help us serve the community</p>
+        </div>
+    </section>
+
+    <!-- Donation Funds -->
+    <section class="donation-funds">
+        <div class="container">
+            <div class="section-header">
+                <h2>Donation Funds</h2>
+                <p>Choose a fund to support</p>
+            </div>
+            <div class="funds-grid">
+                <div class="fund-card" data-fund="general">
+                    <i class="fas fa-mosque"></i>
+                    <h3>General Fund</h3>
+                    <p>Support the daily operations and maintenance of the Masjid</p>
+                </div>
+                <div class="fund-card" data-fund="building">
+                    <i class="fas fa-building"></i>
+                    <h3>Building Fund</h3>
+                    <p>Contribute to expansion and improvement projects</p>
+                </div>
+                <div class="fund-card" data-fund="charity">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Charity Fund</h3>
+                    <p>Help those in need in our community</p>
+                </div>
+                <div class="fund-card" data-fund="zakat">
+                    <i class="fas fa-coins"></i>
+                    <h3>Zakat Fund</h3>
+                    <p>Fulfill your Zakat obligation</p>
+                </div>
+                <div class="fund-card" data-fund="education">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education Fund</h3>
+                    <p>Support our educational programs and classes</p>
+                </div>
+                <div class="fund-card" data-fund="ramadan">
+                    <i class="fas fa-moon"></i>
+                    <h3>Ramadan Fund</h3>
+                    <p>Special fund for Ramadan activities and iftar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form -->
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-wrapper">
+                <div class="donation-form-container">
+                    <h2>Make a Donation</h2>
+                    <form id="donationForm" class="donation-form">
+                        <div class="form-group">
+                            <label for="donorName">Full Name *</label>
+                            <input type="text" id="donorName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorEmail">Email *</label>
+                            <input type="email" id="donorEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorPhone">Phone Number</label>
+                            <input type="tel" id="donorPhone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="donationFund">Select Fund *</label>
+                            <select id="donationFund" name="fund" required>
+                                <option value="general">General Fund</option>
+                                <option value="building">Building Fund</option>
+                                <option value="charity">Charity Fund</option>
+                                <option value="zakat">Zakat Fund</option>
+                                <option value="education">Education Fund</option>
+                                <option value="ramadan">Ramadan Fund</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="donationAmount">Amount (USD) *</label>
+                            <input type="number" id="donationAmount" name="amount" min="1" step="0.01" required>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="recurring" id="recurringDonation">
+                                Make this a recurring monthly donation
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label for="donationNotes">Additional Notes (Optional)</label>
+                            <textarea id="donationNotes" name="notes" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="anonymous" id="anonymousDonation">
+                                Donate anonymously
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Proceed to Payment</button>
+                    </form>
+                </div>
+                <div class="donation-info">
+                    <h3>Other Ways to Donate</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Bank Transfer</h4>
+                                <p>Account: 1234567890<br>Bank: [Bank Name]<br>SWIFT: [SWIFT Code]</p>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-qrcode"></i>
+                            <div>
+                                <h4>QR Code Payment</h4>
+                                <p>Scan the QR code at the Masjid to make a quick payment</p>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <div>
+                                <h4>Cash Donation</h4>
+                                <p>Visit the Masjid office during operating hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="donation-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>All donations are tax-deductible. You will receive a receipt for your contribution.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-mosque"></i> Masjid MNSA</h3>
+                    <p>A place of worship, community, and spiritual growth. Serving our community with dedication and faith.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="prayer-times.html">Prayer Times</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="donate.html">Donations</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="events.html">Event Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Mosque Street, City, State 12345</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@masjidmnsa.org</li>
+                    </ul>
+                    <a href="https://wa.me/15551234567" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Masjid MNSA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/donate.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

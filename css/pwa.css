@@ -1,0 +1,90 @@
+/* Progressive Web App Styles */
+
+/* Online Status Indicator */
+.online-status {
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    z-index: 9999;
+    display: none;
+    box-shadow: var(--shadow);
+}
+
+.online-status.online {
+    background: #28a745;
+    color: white;
+    display: block;
+}
+
+.online-status.offline {
+    background: #dc3545;
+    color: white;
+    display: block;
+}
+
+/* PWA Notification */
+.pwa-notification {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: white;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow-lg);
+    z-index: 10001;
+    max-width: 300px;
+    transform: translateX(400px);
+    transition: transform 0.3s ease;
+    border-left: 4px solid var(--primary-color);
+}
+
+.pwa-notification.show {
+    transform: translateX(0);
+}
+
+.pwa-notification.success {
+    border-left-color: #28a745;
+}
+
+.pwa-notification.warning {
+    border-left-color: #ffc107;
+}
+
+.pwa-notification.info {
+    border-left-color: var(--secondary-color);
+}
+
+/* Standalone Mode Adjustments */
+body.standalone-mode {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+body.standalone-mode .navbar {
+    padding-top: env(safe-area-inset-top);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .pwa-notification {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+        transform: translateY(-100px);
+    }
+
+    .pwa-notification.show {
+        transform: translateY(0);
+    }
+}
+
+/* Splash Screen Styles (for when app opens) */
+@media (display-mode: standalone) {
+    body {
+        background: var(--primary-color);
+    }
+}
